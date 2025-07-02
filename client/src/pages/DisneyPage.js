@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import Header from '../components/Header';
 import './DisneyPage.css';
-//import { useLocation } from 'react-router-dom';
 
 const DisneyPage = () => {
     const [disneyMovies, setDisneyMovies] = useState([]);
