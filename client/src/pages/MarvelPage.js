@@ -17,10 +17,11 @@ const MarvelPage = () => {
         const fetchMarvelMovies = async () => {
             try {
                 const res = await axios.get(`${BACKEND_URL}/api/movie/marvel?page=${page}`);
+                withCredentials: true;
                 setMarvelMovies(res.data.result);
                 setTotalPages(res.data.totalPages);
             } catch (err) {
-                console.error('Failed to fetch Disney movies:', err);
+                console.error('Failed to fetch Marvel movies:', err);
             }
         };
         fetchMarvelMovies();
