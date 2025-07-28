@@ -32,6 +32,7 @@
 - [Landing page](#landing-page)
 - [Account](#account)
 - [Movie Search](#movie-search)
+- [Movie Discovery](#movie-discovery)
 - [Watchedlist](#watched-list)
 - [Wishlist](#wishlist)
 - [Friends List](#friends-list)
@@ -571,8 +572,11 @@ Community reviews can be categorised into 2 types, namely a Star Rating based on
 For Star Rating on a 5 star scale, by collating the community opinions of a movie based with stars, users can quickly gauge the overall reception and quality of a film at a glance. This helps viewers discover highly-rated titles, avoid poorly received ones, and contribute their own opinions to shape the collective impression of each movie.
 
  <ins>Star Rating</ins>
+
 ![Star Rating](Images/StarRating.png)
+
 <ins>Average Star Rating</ins>
+
 ![AverageStar](Images/AverageStar.png)
 
 
