@@ -48,6 +48,24 @@ router.get('/search', async (req, res) => {
     }
 });
 
+router.get('/latest', async (req, res) => {
+    try {
+        const tmdb = await axios.get('https://api.themoviedb.org/3/movie/now_playing', {
+            params: {
+                api_key: process.env.TMDB_API_KEY,
+                language: 'en-US',
+                page: 1,
+            }
+        });
+
+        res.json({ results: tmdb.data.results });
+
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'TMDB latest movies failed'});
+    }
+});
+
 router.get('/timeless', async (req, res) => {
     const tmdbParams = {
         api_key: process.env.TMDB_API_KEY,

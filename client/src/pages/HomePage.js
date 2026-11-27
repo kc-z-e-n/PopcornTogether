@@ -57,9 +57,7 @@ const HomePage = () => {
     useEffect(() => {
         const fetchLatestMovies = async () => {
             try {
-                const res = await axios.get(
-                    `https://api.themoviedb.org/3/movie/now_playing?api_key=***REMOVED***&language=en-US&page=1`
-                );
+                const res = await axios.get(`${BACKEND_URL}/api/movie/latest`);
                 setLatestMovies(res.data.results.slice(0, 4));
             } catch (err) {
                 console.error('Failed to fetch latest movies:', err);
